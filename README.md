@@ -1,185 +1,157 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Harish%20R&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full-Stack%20Developer%20%7C%20MERN%20Enthusiast%20%7C%20Building%20Scalable%20Web%20Apps&descAlignY=62&descSize=16" width="100%"/>
+<!-- ================= HEADER ================= -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:7C3AED&height=200&section=header&text=Abishek%20D.&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Aspiring%20Go%20Backend%20Developer%20%7C%20REST%20APIs%20%7C%20Database%20Development&descAlignY=58&descSize=14" width="100%"/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Harish+R+%F0%9F%91%8B;Full-Stack+MERN+Developer+%F0%9F%9A%80;REST+API+%2B+JWT+Auth+Engineer+%F0%9F%94%90;Clean+Code+%7C+Scalable+Apps+%7C+Real+Impact+%E2%9C%A8" alt="Typing SVG" />
-</div>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Abishek+D.+%F0%9F%91%8B;Aspiring+Go+Backend+Developer+%F0%9F%90%B9;Building+REST+APIs+and+Backend+Systems;Learning+SQL%2C+Testing%2C+and+Clean+Code;Turning+Ideas+Into+Working+Software+%F0%9F%9A%80" alt="Typing SVG"/>
 
 <br/>
 
-<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+<a href="https://github.com/abishekdevakumar">
+  <img src="https://img.shields.io/badge/GitHub-AbishekD-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
+<img src="https://img.shields.io/badge/Focus-Go%20Backend-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go Backend"/>
+<img src="https://img.shields.io/badge/Learning-Every%20Day-22C55E?style=for-the-badge" alt="Learning Every Day"/>
 
-```javascript
-const harish = {
-  name:        "Harish R",
-  location:    "Chennai, Tamil Nadu 🇮🇳",
-  degree:      "B.E. Electronics & Communication Engineering",
-  github:      "github.com/aniharish30",
-  linkedin:    "linkedin.com/in/harisshh",
+</div>
 
-  stack: [
-    "React.js", "Node.js", "Express.js",
-    "MongoDB", "PostgreSQL", "Prisma ORM",
-    "JavaScript", "Python", "Tailwind CSS"
-  ],
+---
 
-  currentlyLearning: [
-    "TypeScript",
-    "Docker & Deployment",
-    "System Design"
-  ],
+## 👨‍💻 About Me
 
-  funFact: "I debugged a CORS issue at 2 AM and felt like a superhero 🦸",
+```go
+package main
 
-  motto: () => "Build things that matter. Ship code that scales.",
-};
+type Developer struct {
+    Name      string
+    Location  string
+    Education string
+    Role      string
+    Interests []string
+}
+
+func main() {
+    me := Developer{
+        Name:      "Abishek D.",
+        Location:  "Nagercoil, Tamil Nadu, India",
+        Education: "MSc Computer Science",
+        Role:      "Aspiring Go Backend Developer",
+        Interests: []string{
+            "Golang",
+            "REST API Development",
+            "SQL & SQLite",
+            "CRUD Operations",
+            "Unit Testing",
+            "Backend Development",
+        },
+    }
+
+    _ = me
+}
 ```
 
-<br clear="right"/>
+- 🐹 Learning **Go (Golang)** and backend application development.
+- 🔌 Exploring REST APIs, HTTP handlers, and CRUD operations.
+- 🗄️ Practicing SQL, SQLite, and database connectivity.
+- 🧪 Learning automated testing and debugging in Go.
+- 🔧 Improving my Git and GitHub workflow.
+- 🎯 Goal: Build reliable, maintainable, and production-ready backend applications.
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages**
+### Languages
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+</p>
 
-**Frontend**
+### Backend Development
 
-![React](https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Go%20net%2Fhttp-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go net/http"/>
+  <img src="https://img.shields.io/badge/REST%20APIs-2563EB?style=for-the-badge&logo=postman&logoColor=white" alt="REST APIs"/>
+  <img src="https://img.shields.io/badge/CRUD%20Operations-7C3AED?style=for-the-badge" alt="CRUD"/>
+  <img src="https://img.shields.io/badge/JSON-111827?style=for-the-badge&logo=json&logoColor=white" alt="JSON"/>
+</p>
 
-**Backend**
+### Databases
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-FF6C37?style=flat-square&logo=postman&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+</p>
 
-**Databases**
+### Tools & Development Workflow
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma_ORM-2D3748?style=flat-square&logo=prisma&logoColor=white)
-
-**Tools & DevOps**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <a href="https://github.com/aniharish30">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=aniharish30&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
-  </a>
-  <a href="https://github.com/aniharish30">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aniharish30&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
-  </a>
-</div>
-
----
-
-## 🔥 Streak Stats
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=aniharish30&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10" alt="GitHub Streak"/>
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aniharish30&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Activity Graph"/>
-</div>
-
----
-
-## 🏆 Trophy Wall
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=aniharish30&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4" alt="Trophies"/>
-</div>
-
----
-
-## 💼 Work Experience
-
-<details>
-  <summary>🏢 <strong>MashupTech, Kochi</strong> — App Development Intern &nbsp;|&nbsp; Feb 2025</summary>
-
-  <br/>
-
-  > ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![REST API](https://img.shields.io/badge/REST_APIs-FF6C37?style=flat-square&logo=postman&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-  - 📱 Developed and maintained **authentication & profile modules** for a production mobile application
-  - 🔗 Integrated **REST APIs** to manage dynamic user data efficiently across app screens
-  - 🐛 Resolved critical **UI bugs** improving application stability and user experience
-  - 🤝 Collaborated with team members to ship **production-level features** on schedule
-
-</details>
-
-<details>
-  <summary>🏢 <strong>Future Tech Labs</strong> — Full Stack Development Intern &nbsp;|&nbsp; May 2025 – Sep 2025</summary>
-
-  <br/>
-
-  > ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-
-  - ⚡ Completed intensive **MERN stack** training with hands-on full-stack project development
-  - 🔧 Built **full-stack applications** with seamless frontend-backend integration
-  - 🛠️ Developed **RESTful APIs** and managed database connectivity for multiple projects
-  - 🗄️ Integrated **MongoDB and PostgreSQL** databases using Prisma ORM for data management
-
-</details>
-
-<details>
-  <summary>🏢 <strong>Srishti Innovative, Technopark</strong> — Web Designing Intern &nbsp;|&nbsp; 1 Week</summary>
-
-  <br/>
-
-  > ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-  - 🎨 Designed **responsive website layouts** using HTML, CSS, and JavaScript
-  - 📐 Applied modern web design principles for **cross-device compatibility**
-
-</details>
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/Testing-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go testing"/>
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-<div align="center">
+### 1. 🎓 Student Management System
 
-| Project | Stack | Highlights |
-|---|---|---|
-| 🛒 **[E-Commerce Web App](https://github.com/aniharish30)** | React · Node · Express · MongoDB · Prisma | JWT auth + protected routes · RESTful product/cart/order APIs · Responsive UI for mobile & desktop · Tested with Postman |
-| 🎓 **[Student Management API](https://github.com/aniharish30)** | Node.js · Express · Prisma · MongoDB · PostgreSQL | Dual-database support (MongoDB + PostgreSQL) · Full CRUD operations · Scalable backend architecture · JSON-based API design |
-| 🤖 **[Career Guidance Chatbot](https://github.com/aniharish30)** | Python | Query-based dynamic recommendations · Structured response handling · Guides students to suitable career paths |
+**Tech:** Go · HTML · SQL/SQLite (database integration in progress)
 
-</div>
+A web-based student management application focused on learning backend development and database integration.
+
+- Student information management.
+- CRUD operations: Create, Read, Update, and Delete.
+- HTTP handlers and HTML templates.
+- Input validation and error handling.
+- Automated testing with Go's testing package.
+
+### 2. 🔐 Blockchain-Based Certificate Verification System
+
+**Tech:** Python · Flask · Web3 · Ganache · MetaMask
+
+An academic project designed to verify the authenticity of certificates using blockchain technology.
+
+- Certificate upload and verification workflow.
+- SHA-256 file hashing.
+- Blockchain-based verification concepts.
+- Certificate management and revocation features.
+
+### 3. 📊 Go Income Metrics CLI
+
+**Tech:** Go · CSV · Command-Line Flags
+
+A command-line learning project for calculating statistics from income data stored in CSV files.
+
+- Mean, median, minimum, and maximum.
+- Mode calculation.
+- CSV file parsing and numeric conversion.
+- Command-line argument handling.
+- Error handling for invalid inputs and files.
 
 ---
 
-## 🏅 Achievements & Certifications
+## 📊 GitHub Statistics
 
 <div align="center">
 
-| 🏆 | Achievement | Details |
-|---|---|---|
-| 📜 | **MERN Full Stack Certification** | REVAMP — MongoDB, Express, React, Node.js with REST APIs, Auth & DB · Dec 2025 – Apr 2026 |
-| 🌐 | **Networking Essentials** | Cisco Networking Academy |
-| 🐍 | **Python Programming** | G-Tech Computer Education |
-| 🔐 | **Cyber Security Awareness** | Udemy |
-| 🎖️ | **NCC "A" Certificate** | National Cadet Corps |
+<a href="https://github.com/abishekdevakumar">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=abishekdevakumar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
+</a>
+
+<a href="https://github.com/abishekdevakumar">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abishekdevakumar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages"/>
+</a>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=abishekdevakumar&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" width="70%"/>
 
 </div>
 
@@ -187,32 +159,56 @@ const harish = {
 
 ## 🎓 Education
 
-<div align="center">
+**Master of Science in Computer Science (MSc)**
 
-| Degree | Institution | Year | Score |
-|---|---|---|---|
-| 🎓 B.E. Electronics & Communication Engineering | Ponjesly College of Engineering, Nagercoil | 2021 – 2025 | CGPA: 7.34 |
+St. Hindu College
 
-</div>
+- CGPA: 8.2
 
 ---
 
-## 🧠 Currently Learning
+## 📚 Currently Learning
 
-```
-🟦 TypeScript          →  Type-safe JavaScript, Interfaces, Generics
-🐳 Docker              →  Containerization, docker-compose, Deployment
-⚙️  System Design       →  Scalability, Load Balancing, Microservices
-☁️  Cloud Basics        →  AWS S3, EC2, Serverless Functions
-🔒 Advanced Auth       →  OAuth 2.0, Refresh Tokens, Role-Based Access
+```text
+🐹 Go Backend Development
+   ├── REST API design
+   ├── HTTP handlers and middleware
+   ├── Error handling and clean code
+   └── Go project structure
+
+🗄️ Database Development
+   ├── SQL and SQLite
+   ├── Database connections
+   ├── CRUD operations
+   └── Query execution
+
+🧪 Software Quality
+   ├── Unit testing in Go
+   ├── HTTP handler testing
+   ├── Debugging
+   └── Test-driven development basics
+
+🔧 Developer Workflow
+   ├── Git and GitHub
+   ├── Code reviews
+   ├── API documentation
+   └── Docker and deployment fundamentals
 ```
 
 ---
 
+## 🤝 Let's Connect
+
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=aniharish30&label=Profile+Views&color=70a5fd&style=flat-square" alt="Profile Views"/>
-  <br/><br/>
-  <i>✉️ harishradhakrishnann@gmail.com &nbsp;|&nbsp; 🔗 <a href="https://linkedin.com/in/harisshh">linkedin.com/in/harisshh</a></i>
+
+<a href="https://github.com/abishekdevakumar">
+  <img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/>
+</a>
+
+💬 Interested in backend development, Go, APIs, databases, and collaborative projects.
+
+**"Learn continuously. Build consistently. Improve every day."**
+
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:7C3AED&height=120&section=footer" width="100%"/>
