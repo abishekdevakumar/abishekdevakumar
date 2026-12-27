@@ -1,26 +1,3 @@
-const harish = {
-  name:        "Harish R",
-  location:    "Chennai, Tamil Nadu 🇮🇳",
-  degree:      "B.E. Electronics & Communication Engineering",
-  github:      "github.com/aniharish30",
-  linkedin:    "linkedin.com/in/harisshh",
-
-  stack: [
-    "React.js", "Node.js", "Express.js",
-    "MongoDB", "PostgreSQL", "Prisma ORM",
-    "JavaScript", "Python", "Tailwind CSS"
-  ],
-
-  currentlyLearning: [
-    "TypeScript",
-    "Docker & Deployment",
-    "System Design"
-  ],
-
-  funFact: "I debugged a CORS issue at 2 AM and felt like a superhero 🦸",
-
-  motto: () => "Build things that matter. Ship code that scales.",
-};
 # Hi, I'm Abishek D. 👋
 
 ### Aspiring Go Backend Developer
